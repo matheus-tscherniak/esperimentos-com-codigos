@@ -1,8 +1,10 @@
-// import { Especie } from "./Especie";
+import { Especie } from "./Especie";
 
-// export class Pokemon implements Especie {
+export class Pokemon extends Especie {
 
-//     constructor (HP, ataque, defesa, ataqueESP, defesaESP, velocidade, especie, nome) {
-//         super(HP, ataque, defesa, ataqueESP, defesaESP, velocidade, especie, nome)
-//     }
-// }
+    constructor (HP:number, ataque:number, defesa:number, ataqueESP:number, defesaESP:number, velocidade:number, especie:string, nome:string) {
+        super(HP, ataque, defesa, ataqueESP, defesaESP, velocidade, especie, nome)
+    }
+
+    
+}
