@@ -1,7 +1,8 @@
-# Neste diario vou escrever o que preciso anotar de importante
+## Neste diario vou escrever o que preciso anotar de importante
 
-codigos do GIT
+## codigos do GIT
 
 - git add .
 - git commit -m ""
 - git push original main
+
